@@ -1,4 +1,4 @@
-# 🌟 My SQL Server Projects 🌟
+# 🌟 SQL Server Projects 🌟
 
 Welcome to my collection of SQL Server projects! Here, you’ll find various projects I’ve worked on. Feel free to explore, and if you have any feedback or suggestions, please share them with me. Your thoughts are always welcome! 💬
 
